@@ -1,0 +1,1 @@
+{"name":"lockup-backend","version":"6.2.0","private":true,"main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
